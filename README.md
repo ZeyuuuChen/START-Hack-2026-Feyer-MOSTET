@@ -1,5 +1,13 @@
 # Faster Physics — START Hack Munich 2026
 
+<!-- hackathon-info -->
+> **START Hack Munich 2026 — Feyer Challenge: Faster Physics** · Nov 2026 · **🏆 4th Place (Speed Ranking)**
+>
+> Team of three. Sped up the Differometor optical-physics simulator **92×** (66.8 s → 0.73 s on one CPU core) with unchanged physics, float64, and all 193 gradients matching the original.
+>
+> How: a shared sparse LU instead of dense solves, a hand-written adjoint gradient, and NumPy physics behind a single `jax.custom_vjp`, removing nearly all XLA compile time.
+<!-- /hackathon-info -->
+
 Make **Differometor** faster for general optical setups while preserving its physical predictions and gradients.
 
 This repository includes the public simulator source, example data, [challenge PDF](challenge.pdf), [judging criteria PDF](judging-criteria.pdf), [editable brief](challenge.docx), a short [start-here example](start_here.py), the [original benchmark](benchmark.py), and a second [aLIGO benchmark](benchmark_aligo.py). No separate simulator checkout or GPU is required.
